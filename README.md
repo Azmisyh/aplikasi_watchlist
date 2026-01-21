@@ -1,6 +1,6 @@
 # 🎬 Movie Watchlist App
 
-Movie Watchlist App adalah aplikasi mobile dan web yang dibuat menggunakan **Flutter** untuk membantu pengguna mengelola daftar film yang ingin ditonton dan film favorit. Aplikasi ini terintegrasi dengan **REST API (Mock API)** untuk menampilkan data film dan **Firebase** untuk autentikasi serta penyimpanan data pengguna.
+Movie Watchlist App adalah aplikasi mobile dan web yang dibuat menggunakan **Flutter** untuk membantu pengguna mengelola daftar film yang ingin ditonton dan film favorit. Aplikasi ini terintegrasi dengan **REST API (Mock API)** untuk menampilkan data film dan **Supabase** untuk autentikasi serta penyimpanan data pengguna.
 
 ---
 
@@ -20,17 +20,17 @@ Movie Watchlist App adalah aplikasi mobile dan web yang dibuat menggunakan **Flu
 
 ### 📌 Watchlist
 - Menyimpan daftar film yang ingin ditonton
-- Data tersimpan di **Firebase Firestore**
+- Data tersimpan di **Supabase**
 - Fitur swipe untuk menghapus film dari watchlist
 
 ### ❤️ Favorite
 - Menyimpan film favorit pengguna
-- Data tersinkronisasi secara real-time menggunakan Firebase
+- Data tersinkronisasi secara real-time menggunakan Supabase
 
 ### 👤 Autentikasi Pengguna
 - Login menggunakan email & password
 - Registrasi akun baru
-- Autentikasi menggunakan **Firebase Authentication**
+- Autentikasi menggunakan **Supabase Authentication**
 
 ### 🧑 Profile
 - Menampilkan informasi akun pengguna
@@ -54,6 +54,6 @@ Aplikasi ini dibangun menggunakan:
 
 - **Frontend**: Flutter (Dart)
 - **REST API**: MockAPI.io
-- **Database**: Firebase Firestore
+- **Database**: Supabase
 - **Authentication**: Firebase Authentication
 - **UI & Animasi**: Material Design, Dismissible
